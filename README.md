@@ -25,7 +25,7 @@ før dere setter det i drift.
   uten.
 - **Dere trenger egne API-nøkler** til språkmodellene (Gemini, Anthropic for Regnskap, ElevenLabs
   for Transkriber). Regnskap kan søke og laste ned årsregnskap uten nøkkel.
-- **Øyeblikksbilder, ikke utviklingshistorikk.** Repoet oppdateres når vi har noe nytt å dele.
+
 
 ## Bruk det fritt
 
